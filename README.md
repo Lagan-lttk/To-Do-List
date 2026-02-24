@@ -1,40 +1,40 @@
-📝 Lista de Tarefas
+<h1>📝 Lista de Tarefas </h1>
 
 Uma aplicação simples de lista de tarefas (To-Do List) feita com HTML, CSS e JavaScript puro, que permite adicionar, remover e salvar tarefas no navegador usando localStorage.
 
-📌 Descrição
+<h2>📌 Descrição</h2>
 
 Este projeto tem como objetivo praticar manipulação do DOM, eventos e armazenamento de dados no navegador.
 
 O usuário pode:
 
-✅ Adicionar uma nova tarefa
+- ✅ Adicionar uma nova tarefa
 
-🗑️ Remover uma tarefa
+- 🗑️ Remover uma tarefa
 
-💾 Salvar automaticamente as tarefas no navegador
+- 💾 Salvar automaticamente as tarefas no navegador
 
-🔄 Manter as tarefas mesmo após fechar ou recarregar a página
+- 🔄 Manter as tarefas mesmo após fechar ou recarregar a página
 
 As tarefas são armazenadas no localStorage, garantindo persistência dos dados sem necessidade de banco de dados.
 
-🚀 Tecnologias Utilizadas
+<h2>🚀 Tecnologias Utilizadas </h2>
 
-HTML5
+- HTML5
 
-CSS3
+- CSS3
 
-JavaScript (Vanilla JS)
+- JavaScript 
 
 LocalStorage (Web Storage API)
 
-📂 Estrutura do Projeto
+<h2>📂 Estrutura do Projeto</h2>
 /projeto
   ├── index.html
   ├── style.css
   ├── script.js
   └── README.md
-🧠 Conceitos Praticados
+<h2>🧠 Conceitos Praticados </h2>
 
 Seleção de elementos com querySelector
 
@@ -48,17 +48,7 @@ Armazenamento com localStorage
 
 Delegação de eventos
 
-▶️ Como Executar
-
-Clone ou baixe o projeto.
-
-Abra o arquivo index.html no navegador.
-
-Comece a adicionar suas tarefas 😉
-
-Não é necessário instalar nenhuma dependência.
-
-📸 Funcionalidades
+<h2>📸 Funcionalidades</h2>
 
 Adicionar tarefa pressionando Enter
 
