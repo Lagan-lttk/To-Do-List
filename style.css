@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #9e4edf, #2e0041);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.input-tarefa {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.input-tarefa:focus {
+  outline: none;
+  border-color: #4e73df;
+}
+
+.btn-tarefa {
+  padding: 10px 15px;
+  border: none;
+  background-color: #4e73df;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-tarefa:hover {
+  background-color: #2e59d9;
+}
+
+.tarefas {
+  margin-top: 20px;
+  list-style: none;
+}
+
+.tarefas li {
+  background: #f8f9fc;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apagar {
+  background-color: #e74a3b;
+  border: none;
+  padding: 5px 8px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apagar:hover {
+  background-color: #c0392b;
+}
